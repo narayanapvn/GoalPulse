@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delete My Data and Account – GoalPulse</title>
+  <meta name="description" content="How to delete all GoalPulse data: app data, Google Drive backup, Google sign-in connection, Health Connect permission and advertising ID.">
+  <meta name="theme-color" content="#0a7a73">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="GoalPulse home">
+        <svg viewBox="0 0 64 40" aria-hidden="true"><path d="M2 22 H14 L20 6 L28 36 L35 14 L39 22 H44 L49 30 L60 8" fill="none" stroke="#e8336b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        GoalPulse
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+        <a href="delete-account.html" aria-current="page">Delete my data</a>
+        <button class="theme-btn" type="button" aria-label="Switch colour theme">Dark mode</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <div class="doc-head">
+        <h1>Delete my data and account</h1>
+        <p class="meta">GoalPulse – Habit Task Planner · Last updated 27 November 2026</p>
+      </div>
+
+      <div class="doc-grid">
+        <nav class="toc" aria-label="On this page">
+          <strong>On this page</strong>
+          <ol>
+            <li><a href="#overview">Before you start</a></li>
+            <li><a href="#steps">Delete everything</a></li>
+            <li><a href="#partial">Delete only part</a></li>
+            <li><a href="#checklist">Checklist</a></li>
+            <li><a href="#request">Ask us by email</a></li>
+          </ol>
+        </nav>
+
+        <article class="doc">
+          <div class="plain">
+            <h2>In plain words</h2>
+            <p>GoalPulse has no developer-run accounts or servers, so <strong>there is no account on our side to delete</strong> and we hold none of your data. Your information is on your phone and, if you turned on sync, in a hidden folder in your own Google Drive. You can remove all of it yourself in a few minutes using the steps below.</p>
+          </div>
+
+          <h2 id="overview">Before you start</h2>
+          <p>Deleting is permanent. If you want to keep a copy of your goals, first use the app’s backup export to save a file you control. Then follow the steps in order, because deleting the Drive backup <em>before</em> clearing the app could let the app upload your data again.</p>
+
+          <h2 id="steps">Delete everything, in order</h2>
+          <ol class="steps">
+            <li>
+              <h3>Stop sync and clear the app’s data on your phone</h3>
+              <p>If the app has a Drive sync switch in <em>Settings</em>, turn it off first. Then open Android <em>Settings → Apps → GoalPulse → Storage → Clear data</em> (the menu names vary slightly by phone). This removes all goals, check-ins, notes, schedules and settings stored on the device, and signs the app out.</p>
+            </li>
+            <li>
+              <h3>Delete the Google Drive backup</h3>
+              <p>Open <a href="https://drive.google.com" rel="noopener">drive.google.com</a> on a computer, click the gear icon, choose <em>Settings → Manage apps</em>, find <strong>GoalPulse</strong>, open <em>Options</em> and choose <em>Delete hidden app data</em>. This removes the hidden file <code>goaltracker_sync.json</code>. Google may change these menus over time; if so, search the Google Drive Help for “delete hidden app data”.</p>
+            </li>
+            <li>
+              <h3>Remove GoalPulse’s access to your Google account</h3>
+              <p>Go to <a href="https://myaccount.google.com/connections" rel="noopener">myaccount.google.com/connections</a> (or <em>Google Account → Security → Your connections to third-party apps and services</em>), choose <strong>GoalPulse</strong>, and select <em>Delete all connections</em>.</p>
+            </li>
+            <li>
+              <h3>Remove the Health Connect permission</h3>
+              <p>Open <em>Settings → Health Connect → App permissions → GoalPulse</em> and remove access to steps and distance. GoalPulse only reads this data and never writes it. Your step history in Health Connect belongs to you and to the apps that wrote it.</p>
+            </li>
+            <li>
+              <h3>Uninstall the app</h3>
+              <p>Open the Google Play Store, search for <em>GoalPulse – Habit Task Planner</em> and tap <em>Uninstall</em>, or touch and hold the app icon and choose <em>Uninstall</em>. Any progress report images you saved or shared are normal files in your gallery or files app, so delete them there if you want them gone.</p>
+            </li>
+            <li>
+              <h3>Reset your advertising ID (optional)</h3>
+              <p>Ads are served by Google AdMob. In Android go to <em>Settings → Google → Ads → Delete advertising ID</em> (or reset it) to remove the identifier ad services use. Menu names can differ between devices.</p>
+            </li>
+          </ol>
+
+          <h2 id="partial">Delete only part of your data</h2>
+          <details class="way">
+            <summary>Remove one goal or sub-task</summary>
+            <div class="way-body">
+              <p>Open the goal in the app, choose <em>Edit</em> and delete it. Deleting a goal also removes its schedule items and check-ins. If sync is on, the deletion is carried to your Drive backup the next time sync runs.</p>
+            </div>
+          </details>
+          <details class="way">
+            <summary>Stop backups but keep local data</summary>
+            <div class="way-body">
+              <p>Turn off Drive sync in the app, then do steps 2 and 3 above. Your data stays on your phone only.</p>
+            </div>
+          </details>
+          <details class="way">
+            <summary>Withdraw ad consent</summary>
+            <div class="way-body">
+              <p>Use the privacy options shown in the app for your region (where available) to change your ad choices, and use <em>Settings → Google → Ads</em> on Android to limit personalisation.</p>
+            </div>
+          </details>
+          <details class="way">
+            <summary>Exported backup files and shared reports</summary>
+            <div class="way-body">
+              <p>Files you exported or shared are stored where you put them (phone storage, another cloud, a chat). Delete them there. We cannot reach them.</p>
+            </div>
+          </details>
+
+          <h2 id="checklist">Your checklist</h2>
+          <p>Tick each item as you finish it. Nothing is saved or sent anywhere; this is only for you.</p>
+          <div class="progress" aria-hidden="true"><i></i></div>
+          <ul class="check-list">
+            <li><label><input type="checkbox"><span>Turned off sync and cleared GoalPulse app data</span></label></li>
+            <li><label><input type="checkbox"><span>Deleted hidden app data in Google Drive</span></label></li>
+            <li><label><input type="checkbox"><span>Removed GoalPulse from my Google account connections</span></label></li>
+            <li><label><input type="checkbox"><span>Removed the Health Connect permission</span></label></li>
+            <li><label><input type="checkbox"><span>Uninstalled the app</span></label></li>
+            <li><label><input type="checkbox"><span>Reset my advertising ID (optional)</span></label></li>
+          </ul>
+
+          <h2 id="request">Ask us by email</h2>
+          <p>You do not need our permission to do any of the above. If you still want to send us a deletion or privacy request, or need help with the steps, email <a href="mailto:itspvn4@gmail.com?subject=GoalPulse%20data%20deletion%20request&amp;body=Hello%2C%0A%0AI%20would%20like%20to%20request%20deletion%20of%20my%20GoalPulse%20data.%0A%0ADo%20not%20include%20passwords%20or%20sensitive%20details%20in%20this%20email.%0A">itspvn4@gmail.com</a>. We will reply within 30 days. Since we do not receive or store your app data, our reply will confirm that we hold none and will point you to the steps above, and we will remove your email correspondence if you ask us to.</p>
+          <p>For how data is handled, see the <a href="privacy.html">Privacy Policy</a>.</p>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span id="year">2026</span> GoalPulse. Android app package: com.parshagoaltracker.app</span>
+      <nav aria-label="Footer">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+        <a href="delete-account.html">Delete my data</a>
+        <a href="mailto:itspvn4@gmail.com">Support</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
